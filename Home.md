@@ -6,7 +6,7 @@ Welcome to the FieldApplicationofBlockchain wiki!
 cloudinary에 사진이 50개 되면 백엔드에 알려줌  
 
 ### Back  
-프론트가 사진 50개 되었다고 알려주면 cloudinary로부터 사진 다운로드함
+프론트가 사진 50개 되었다고 알려주면 cloudinary로부터 사진 다운로드함  
 사진 합침   
 합친 사진 cloudinary에 업로드함   
 합친 사진과 사진 이름들 web3js로 NFT 민팅  
