@@ -12,31 +12,33 @@ contract.participants(uint256)을 호출하시면, 인자로 넣은 번호의 NF
 따라서, 만약 currentNum()의 결과가 20이라면, tokenURI()와 participants()에 인자를 1부터 20까지 총 20번 호출하면 지금까지 만들어진 모든 NFT의 사진 주소와 각각의 이름을 받을 수 있습니다.  
 https://ropsten.etherscan.io/token/0xda78b7b746f961fc3c177579fe8ac70c422240f1#readContract 요기 readContract에서 확인할 수 있습니다.  
 
-`// currentNum()`
-`{`
-       `constant: true,`
-       `inputs: [],`
-       `name: "currentNum",`
-       `outputs: [{ name: "num", type: "uint256" }],`
-       `type: "function",`
- `},`
+'''
+// currentNum()
+{
+       constant: true,
+       inputs: [],
+       name: "currentNum",
+       outputs: [{ name: "num", type: "uint256" }],
+       type: "function",
+ },
 
-`// tokenURI()`
-  `{`
-    `constant: true,`
-    `inputs: [{ type: "uint256" }],`
-    `name: "tokenURI",`
-    `outputs: [{ type: "string" }],`
-    `type: "function",`
-  `},`
+// tokenURI()
+  {
+    constant: true,
+    inputs: [{ type: "uint256" }],
+    name: "tokenURI",
+    outputs: [{ type: "string" }],
+    type: "function",
+  },
 
-`// participants()`
-  `{`
-    `constant: true,`
-    `inputs: [{ type: "uint256" }],`
-    `name: "participants",`
-    `outputs: [{ type: "string" }],`
-    `type: "function",`
-  `},`
+// participants()
+  {
+    constant: true,
+    inputs: [{ type: "uint256" }],
+    name: "participants",
+    outputs: [{ type: "string" }],
+    type: "function",
+  },
+'''
 
 abi는 아마 이정도로 짜면 될 것 같습니다.  
